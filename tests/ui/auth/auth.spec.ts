@@ -6,4 +6,3 @@ test('Sign in flow with mock', async ({ page }) => {
   const orderPage = await loginPage.authorize('testuser', 'testpassword')
   await expect(orderPage.statusButton).toBeVisible()
 })
-

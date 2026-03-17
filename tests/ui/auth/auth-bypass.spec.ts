@@ -1,6 +1,12 @@
 import { expect, test } from '@playwright/test'
 import { SERVICE_URL } from '../../../config/env-data'
-import { mockOrderCreation, mockOrderNotFound, mockOrderSearch, mockOrdersList, OrderStatus } from '../../mocks/mock-orders'
+import {
+  mockOrderCreation,
+  mockOrderNotFound,
+  mockOrderSearch,
+  mockOrdersList,
+  OrderStatus,
+} from '../../mocks/mock-orders'
 import { OrderPage } from '../../pages/order-page'
 import { getBackgroundColor, STATUS_COLORS } from '../../utils/color-validator'
 import { fakeJwt } from '../../utils/jwt-generator'

@@ -38,7 +38,11 @@ export async function mockOrderCreation(page: Page, trackingCode: number = 12345
   })
 }
 
-export async function mockOrderSearch(page: Page, status: OrderStatus, orderData?: Partial<OrderData>) {
+export async function mockOrderSearch(
+  page: Page,
+  status: OrderStatus,
+  orderData?: Partial<OrderData>,
+) {
   const data: OrderData = { ...defaultOrderData, status, ...orderData }
   await page.route('**/orders/*', async (route) => {
     await route.fulfill({ json: data, status: 200 })
